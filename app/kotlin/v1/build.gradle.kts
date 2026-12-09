@@ -21,6 +21,7 @@ repositories {
 extra["springModulithVersion"] = "2.2.0-M1"
 
 dependencies {
+	implementation("org.springframework.modulith:spring-modulith-core")
 	implementation("org.springframework.boot:spring-boot-starter-actuator")
 	implementation("org.springframework.boot:spring-boot-starter-data-r2dbc")
 	implementation("org.springframework.boot:spring-boot-starter-validation")
