@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "17/3ORQlzW0=",
+  "success": true,
+  "projectFilePath": "/home/lazaro-damasceno/Projetos/Health-Appointments-System/app/csharp/v1/v1.csproj",
+  "expectedPackageFiles": [
+    "/home/lazaro-damasceno/.nuget/packages/microsoft.aspnetcore.openapi/11.0.1/microsoft.aspnetcore.openapi.11.0.1.nupkg.sha512",
+    "/home/lazaro-damasceno/.nuget/packages/microsoft.openapi/3.11.0/microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
