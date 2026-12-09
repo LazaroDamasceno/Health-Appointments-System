@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="Exceptions/Exceptions.csproj" />
   <Project Path="v1/v1.csproj" />
 </Solution>
