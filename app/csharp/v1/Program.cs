@@ -9,7 +9,6 @@ if (app.Environment.IsDevelopment())
 {
     app.MapSwagger();
     app.MapSwaggerUI();
-    ;
 }
 
 app.UseHttpsRedirection();
