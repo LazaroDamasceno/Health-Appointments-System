@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/lazaro-damasceno/Projetos/Health-Appointments-System/app/csharp/Exceptions/Exceptions.csproj": {}
+    "/home/lazaro/Projetos/Health-Appointments-System/api/csharp/Exceptions/Exceptions.csproj": {}
   },
   "projects": {
-    "/home/lazaro-damasceno/Projetos/Health-Appointments-System/app/csharp/Exceptions/Exceptions.csproj": {
+    "/home/lazaro/Projetos/Health-Appointments-System/api/csharp/Exceptions/Exceptions.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/lazaro-damasceno/Projetos/Health-Appointments-System/app/csharp/Exceptions/Exceptions.csproj",
+        "projectUniqueName": "/home/lazaro/Projetos/Health-Appointments-System/api/csharp/Exceptions/Exceptions.csproj",
         "projectName": "Exceptions",
-        "projectPath": "/home/lazaro-damasceno/Projetos/Health-Appointments-System/app/csharp/Exceptions/Exceptions.csproj",
-        "packagesPath": "/home/lazaro-damasceno/.nuget/packages/",
-        "outputPath": "/home/lazaro-damasceno/Projetos/Health-Appointments-System/app/csharp/Exceptions/obj/",
+        "projectPath": "/home/lazaro/Projetos/Health-Appointments-System/api/csharp/Exceptions/Exceptions.csproj",
+        "packagesPath": "/home/lazaro/.nuget/packages/",
+        "outputPath": "/home/lazaro/Projetos/Health-Appointments-System/api/csharp/Exceptions/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/lazaro-damasceno/.nuget/NuGet/NuGet.Config"
+          "/home/lazaro/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
@@ -61,7 +61,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/lazaro-damasceno/.dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/home/lazaro/.dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",

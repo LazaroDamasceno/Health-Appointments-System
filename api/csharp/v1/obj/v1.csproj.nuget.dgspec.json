@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/home/lazaro-damasceno/Projetos/Health-Appointments-System/app/csharp/v1/v1.csproj": {}
+    "/home/lazaro/Projetos/Health-Appointments-System/api/csharp/v1/v1.csproj": {}
   },
   "projects": {
-    "/home/lazaro-damasceno/Projetos/Health-Appointments-System/app/csharp/v1/v1.csproj": {
+    "/home/lazaro/Projetos/Health-Appointments-System/api/csharp/v1/v1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/lazaro-damasceno/Projetos/Health-Appointments-System/app/csharp/v1/v1.csproj",
+        "projectUniqueName": "/home/lazaro/Projetos/Health-Appointments-System/api/csharp/v1/v1.csproj",
         "projectName": "v1",
-        "projectPath": "/home/lazaro-damasceno/Projetos/Health-Appointments-System/app/csharp/v1/v1.csproj",
-        "packagesPath": "/home/lazaro-damasceno/.nuget/packages/",
-        "outputPath": "/home/lazaro-damasceno/Projetos/Health-Appointments-System/app/csharp/v1/obj/",
+        "projectPath": "/home/lazaro/Projetos/Health-Appointments-System/api/csharp/v1/v1.csproj",
+        "packagesPath": "/home/lazaro/.nuget/packages/",
+        "outputPath": "/home/lazaro/Projetos/Health-Appointments-System/api/csharp/v1/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/home/lazaro-damasceno/.nuget/NuGet/NuGet.Config"
+          "/home/lazaro/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
@@ -86,7 +86,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/home/lazaro-damasceno/.dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/home/lazaro/.dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,11.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,11.0.32767]",
