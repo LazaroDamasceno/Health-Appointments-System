@@ -9,7 +9,7 @@ data class Identifier private constructor(
     val value: String
 ) {
     companion object {
-        private val IdPattern = Regex("^\\d{11}$")
+        private val IdPattern = Regex("^[A-Z]{2}\\d{11}[A-Z]$")
 
         fun invoke(identifier: String): Identifier {
             if (identifier.isBlank()) {
