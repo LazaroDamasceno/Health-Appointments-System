@@ -6,8 +6,7 @@ import com.example.v1.exceptions.RequiredDataException;
 import java.util.regex.Pattern;
 
 public record PhoneNumber(String value) {
-
-    private static final Pattern PhoneNumberPattern = Pattern.compile("^\\d{11}$");
+    private static final Pattern phoneNumberPattern = Pattern.compile("^\\d{11}$");
 
     public PhoneNumber {
         if (value == null || value.isBlank()) {
@@ -15,7 +14,7 @@ public record PhoneNumber(String value) {
         }
 
         var phoneNumberTrimmed = value.trim();
-        if (!PhoneNumberPattern.matcher(phoneNumberTrimmed).matches()) {
+        if (!phoneNumberPattern.matcher(phoneNumberTrimmed).matches()) {
             throw new InvalidFormatException("Phone number is invalid.");
         }
 

@@ -9,7 +9,7 @@ data class Identifier private constructor(
     val value: String
 ) {
     companion object {
-        private val IdPattern = Regex("^[A-Z]{2}\\d{11}[A-Z]$")
+        private val idPattern = Regex("^[A-Z]{2}\\d{11}[A-Z]$")
 
         fun invoke(identifier: String): Identifier {
             if (identifier.isBlank()) {
@@ -17,7 +17,7 @@ data class Identifier private constructor(
             }
 
             val trimmedIdentifier = identifier.trim()
-            if (!IdPattern.matches(trimmedIdentifier)) {
+            if (!idPattern.matches(trimmedIdentifier)) {
                 throw InvalidFormatException("Identifier is invalid.")
             }
 

@@ -7,8 +7,7 @@ import java.util.Locale;
 import java.util.regex.Pattern;
 
 public record Identifier(String value) {
-
-    private static final Pattern IdentifierPattern = Pattern.compile("^[A-Z]{2}\\d{6}[A-Z]$");
+    private static final Pattern identifierPattern = Pattern.compile("^[A-Z]{2}\\d{6}[A-Z]$");
 
     public Identifier {
         if (value == null || value.isBlank()) {
@@ -16,7 +15,7 @@ public record Identifier(String value) {
         }
 
         var identifierTrimmed = value.trim();
-        if (!IdentifierPattern.matcher(identifierTrimmed).matches()) {
+        if (!identifierPattern.matcher(identifierTrimmed).matches()) {
             throw new InvalidFormatException("Identifier is invalid.");
         }
 
